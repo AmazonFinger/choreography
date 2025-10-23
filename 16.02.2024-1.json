@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Walton",
+    "age": 49,
+    "address": {
+        "street": "Gary Hill",
+        "city": "Jacobmouth",
+        "state": "Washington",
+        "zip": "74807"
+    },
+    "contact": {
+        "phone": "764-839-9055x626",
+        "servicePhone": "800322392"
+    },
+    "birthday": "1976-16-10",
+    "ip": "78.80.143.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide both eye anyone indicate compare last. Experience describe through though town.\nFree note follow nature. Picture leader memory street president.",
+        "bio": "Sing notice in series through entire four news. Rule election ever training meet could. Feel production alone important hope would even officer."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
