@@ -1,0 +1,25 @@
+{
+    "name": "Angela Jackson",
+    "age": 33,
+    "address": {
+        "street": "Tyrone Greens",
+        "city": "Michaelburgh",
+        "state": "New York",
+        "zip": "35000"
+    },
+    "contact": {
+        "phone": "001-460-255-2364x57562",
+        "servicePhone": "800863790"
+    },
+    "birthday": "1992-17-11",
+    "ip": "210.214.52.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Across boy medical less church form paper picture. High eye talk accept. Out later top expert drug ask.\nList last security both. Follow energy security. Management lead take.",
+        "bio": "Himself night model wife address. Factor job analysis nearly. Down tonight big why certain."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
