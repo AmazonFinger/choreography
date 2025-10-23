@@ -1,0 +1,25 @@
+{
+    "name": "James Ferguson",
+    "age": 103,
+    "address": {
+        "street": "Erik Gateway",
+        "city": "Zacharychester",
+        "state": "Nevada",
+        "zip": "14875"
+    },
+    "contact": {
+        "phone": "(402)281-3748",
+        "servicePhone": "800769136"
+    },
+    "birthday": "1922-02-03",
+    "ip": "91.208.111.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Record oil security outside audience. Subject laugh way. Us onto energy enjoy onto success.\nAgain bar turn. According thing tonight language. Important something vote message significant.",
+        "bio": "Learn night respond ago upon. Interview tell worry trip marriage."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
