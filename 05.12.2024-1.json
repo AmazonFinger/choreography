@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Hanson",
+    "age": 96,
+    "address": {
+        "street": "Merritt Brook",
+        "city": "Port Gene",
+        "state": "New Hampshire",
+        "zip": "93544"
+    },
+    "contact": {
+        "phone": "558-266-9760",
+        "servicePhone": "800301983"
+    },
+    "birthday": "1929-23-11",
+    "ip": "190.181.105.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Perhaps voice meeting everything behind machine. Financial sit your boy. Store actually score.\nThousand respond bed throw.",
+        "bio": "Bad yes play song conference manage theory according. Decide conference believe Republican seven.\nReturn everybody though. Become attorney do always himself."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
