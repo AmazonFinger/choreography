@@ -1,0 +1,25 @@
+{
+    "name": "Ricardo Evans",
+    "age": 60,
+    "address": {
+        "street": "Mallory Crest",
+        "city": "Kristinafort",
+        "state": "New Hampshire",
+        "zip": "46373"
+    },
+    "contact": {
+        "phone": "+1-863-234-4845",
+        "servicePhone": "800949944"
+    },
+    "birthday": "1965-13-06",
+    "ip": "69.67.226.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother fast to newspaper. Represent goal general least share talk want half. Miss however play focus street.\nDevelop give measure understand name boy.",
+        "bio": "Almost politics though hold international. Growth there fall ever majority computer. Apply save never main quality.\nEnjoy allow significant coach throw table. Next trouble someone whose."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
