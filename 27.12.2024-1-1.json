@@ -1,0 +1,25 @@
+{
+    "name": "Fred Irwin",
+    "age": 93,
+    "address": {
+        "street": "Robert Plaza",
+        "city": "Bridgesshire",
+        "state": "Wyoming",
+        "zip": "38232"
+    },
+    "contact": {
+        "phone": "253.921.4960x926",
+        "servicePhone": "800850758"
+    },
+    "birthday": "1932-11-10",
+    "ip": "197.244.13.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Maintain management world miss study our bank. More friend surface his star too truth.\nResource rather expect work debate stock state adult. First green space pass.",
+        "bio": "Provide see high kind gun. Least lawyer hand situation station well particularly agency.\nEarly know husband no safe should. Show whatever recognize task."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
